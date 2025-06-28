@@ -1,18 +1,20 @@
 import data
 import helpers
+import logging
 
+LOGGER = logging.getLogger( __name__ )
+LOGGER.setLevel( logging.INFO )
 
 class TestUrbanRoutes:
     '''Urban Routes Test Suite'''
-    import helpers
 
     @classmethod
     def setup_class( cls ):
         '''Test Initializer for this Suite'''
         if helpers.is_url_reachable( data.URBAN_ROUTES_URL ):
-            print( 'Connected to the Urban Routes server' )
+            LOGGER.info( 'Connected to the Urban Routes server' )
         else:
-            print( 'Cannot connect to Urban Routes.  Check the server is on and running' )
+            LOGGER.error( 'Cannot connect to Urban Routes.  Check the server is on and running' )
 
     def test_set_route( self ):
         '''undefined'''
