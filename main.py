@@ -49,10 +49,11 @@ class TestUrbanRoutes:
 
     def test_order_2_ice_creams(self):
         '''undefined'''
-        for _ in range(2):  # < we don't care about the returned value from the range
+        #     vvv Adding useless commentary that says what is self-evident in the code
+        # vvv Adding loop to iterate twice for order_2_ice_creams
+        for _ in range(2):  #< we don't care about the returned value from the range
             # TODO: Add in S8
             pass
-        pass
 
     def test_car_search_model_appears(self):
         '''undefined'''
