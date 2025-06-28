@@ -10,7 +10,7 @@ class TestUrbanRoutes:
 
     @classmethod
     def setup_class( cls ):
-        '''Test Initializer for this Suite'''
+        ''' Test Suite Initializer'''
         if helpers.is_url_reachable( data.URBAN_ROUTES_URL ):
             LOGGER.info( 'Connected to the Urban Routes server' )
         else:
@@ -48,7 +48,9 @@ class TestUrbanRoutes:
 
     def test_order_2_ice_creams( self ):
         '''undefined'''
-        # TODO: Add in S8
+        for _ in range( 2 ): #< we don't care about the returned value from the range
+            # TODO: Add in S8
+            pass
         pass
 
     def test_car_search_model_appears( self ):
