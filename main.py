@@ -2,58 +2,59 @@ import data
 import helpers
 import logging
 
-LOGGER = logging.getLogger( __name__ )
-LOGGER.setLevel( logging.INFO )
+LOGGER = logging.getLogger(__name__)
+LOGGER.setLevel(logging.INFO)
+
 
 class TestUrbanRoutes:
     '''Urban Routes Test Suite'''
 
     @classmethod
-    def setup_class( cls ):
+    def setup_class(cls):
         ''' Test Suite Initializer'''
-        if helpers.is_url_reachable( data.URBAN_ROUTES_URL ):
-            LOGGER.info( 'Connected to the Urban Routes server' )
+        if helpers.is_url_reachable(data.URBAN_ROUTES_URL):
+            LOGGER.info('Connected to the Urban Routes server')
         else:
-            LOGGER.error( 'Cannot connect to Urban Routes.  Check the server is on and running' )
+            LOGGER.error('Cannot connect to Urban Routes.  Check the server is on and running')
 
-    def test_set_route( self ):
+    def test_set_route(self):
         '''undefined'''
         # TODO: Add in S8
         pass
 
-    def test_select_plan( self ):
+    def test_select_plan(self):
         '''undefined'''
         # TODO: Add in S8
         pass
 
-    def test_fill_phone_number( self ):
+    def test_fill_phone_number(self):
         '''undefined'''
         # TODO: Add in S8
         pass
 
-    def test_fill_card( self ):
+    def test_fill_card(self):
         '''undefined'''
         # TODO: Add in S8
         pass
 
-    def test_comment_for_driver( self ):
+    def test_comment_for_driver(self):
         '''undefined'''
         # TODO: Add in S8
         pass
 
-    def test_order_blanket_and_handkerchiefs( self ):
+    def test_order_blanket_and_handkerchiefs(self):
         '''undefined'''
         # TODO: Add in S8
         pass
 
-    def test_order_2_ice_creams( self ):
+    def test_order_2_ice_creams(self):
         '''undefined'''
-        for _ in range( 2 ): #< we don't care about the returned value from the range
+        for _ in range(2):  # < we don't care about the returned value from the range
             # TODO: Add in S8
             pass
         pass
 
-    def test_car_search_model_appears( self ):
+    def test_car_search_model_appears(self):
         '''undefined'''
         # TODO: Add in S8
         pass
